@@ -20,7 +20,7 @@ React (Vite) frontend · Node/Express API · MongoDB (Mongoose) · JWT auth · r
    npm run dev              # http://localhost:5173
    ```
 
-Seeded logins: `admin@jobnest.com / Admin@12345` (change in .env before seeding) and `hr@demo.com / Demo@12345`.
+Seeded logins: `taruna@jobnest.com / Taruna@12345` (change in .env before seeding) and `hr@demo.com / Demo@12345`.
 
 ## Deploy
 Backend → Render (root directory `backend`, build `npm install`, start `npm start`, env: MONGO_URI, JWT_SECRET, CLIENT_URL).
