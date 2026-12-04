@@ -3,6 +3,7 @@ A full-stack recruitment platform that connects candidates with employers. Candi
 
 **Live website (Vercel)**
 https://frontend-bice-nu-fyyz0w7044.vercel.app/
+
 **Backend API (Render)**
 https://sem3-web-capstone-jobnest-backend-deploy.onrender.com
 
